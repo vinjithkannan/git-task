@@ -21,7 +21,3 @@ fruits.append("Orange")
 # Iterating with index using enumerate
 for index, fruit in enumerate(fruits):
     print(f"Fruit #{index + 1}: {fruit}")
-
-print("incorrect code");
-
-print("commit and revert")
