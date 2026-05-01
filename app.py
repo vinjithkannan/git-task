@@ -11,3 +11,13 @@ def calculate_area(radius):
 
 r = float(input("Enter radius: "))
 print(f"The area is: {calculate_area(r)}")
+
+
+fruits = ["Apple", "Banana", "Cherry"]
+
+# Adding an item to the list
+fruits.append("Orange")
+
+# Iterating with index using enumerate
+for index, fruit in enumerate(fruits):
+    print(f"Fruit #{index + 1}: {fruit}")
